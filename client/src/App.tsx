@@ -9,27 +9,27 @@ import GameList from "./pages/GameList/GameList";
 import Game from "./pages/Game/Game";
 
 const style = css({
-    width: "100%",
-    height: "100%",
+  width: "100%",
+  height: "100%",
 });
 
 function App() {
-    return (
-        <div css={style}>
-            <BrowserRouter>
-                <Global styles={reset} />
-                <Routes>
-                    <Route path="/" element={<Layout />}>
-                        <Route path="" element={<MenuLayout />}>
-                            <Route path="" element={<Main />} />
-                            <Route path="gamelist" element={<GameList />} />
-                            <Route path="game/:roomID" element={<Game />} />
-                        </Route>
-                    </Route>
-                </Routes>
-            </BrowserRouter>
-        </div>
-    );
+  return (
+    <div css={style}>
+      <BrowserRouter>
+        <Global styles={reset} />
+        <Routes>
+          <Route path="/" element={<Layout />}>
+            <Route path="" element={<MenuLayout />}>
+              <Route path="" element={<Main />} />
+              <Route path="gamelist" element={<GameList />} />
+              <Route path="game/:roomID" element={<Game />} />
+            </Route>
+          </Route>
+        </Routes>
+      </BrowserRouter>
+    </div>
+  );
 }
 
 export default App;
